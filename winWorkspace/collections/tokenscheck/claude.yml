@@ -1,0 +1,39 @@
+info:
+  name: claude
+  type: http
+  seq: 1
+
+http:
+  method: GET
+  url: google.{{end}}
+  headers:
+    - name: name
+      value: abhisek
+  auth: inherit
+
+runtime:
+  variables:
+    - name: end
+      value: com
+  scripts:
+    - type: tests
+      code: bru.setEnvVar("key", "value")
+  assertions:
+    - expression: res.status
+      operator: eq
+      value: "200"
+  actions:
+    - type: set-variable
+      phase: after-response
+      selector:
+        expression: ss
+        method: jsonq
+      variable:
+        name: ""
+        scope: runtime
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5

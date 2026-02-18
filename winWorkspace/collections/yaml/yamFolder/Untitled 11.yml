@@ -1,0 +1,15 @@
+info:
+  name: Untitled 11
+  type: http
+  seq: 6
+
+http:
+  method: GET
+  url: googlre.cvom
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5

@@ -1,0 +1,22 @@
+opencollection: 1.0.0
+info:
+  name: "winWorkspace"
+  type: workspace
+
+collections:
+  - name: "yaml"
+    path: "collections\\yaml"
+  - name: "bry"
+    path: "collections\\bry"
+  - name: "yaml copy"
+    path: "collections\\yaml copy"
+  - name: "bry copy"
+    path: "collections\\bry copy"
+  - name: "bry copy copy"
+    path: "collections\\bry copy copy"
+  - name: "tokenscheck"
+    path: "collections\\tokenscheck"
+
+specs:
+
+docs: ''
